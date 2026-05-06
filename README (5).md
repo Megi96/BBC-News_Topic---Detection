@@ -3,7 +3,7 @@
 A complete, professionally structured pipeline for **unsupervised topic detection** on the BBC News dataset, built for Google Colab. The project compares how different text representations affect the quality and interpretability of K-Means clustering results.
 
 ---
-
+### Check the Web Here https://nlp-project-news.vercel.app/
 ## Overview
 
 This notebook explores whether K-Means clustering can recover the five original BBC news categories (business, entertainment, politics, sport, tech) without using the labels during training. It evaluates five document representations — TF-IDF, three embedding models, and a hybrid — using both quantitative metrics and qualitative interpretation.
@@ -128,4 +128,4 @@ The following files are written to `/content/bbc_topic_outputs/`:
 ```
 Final_Notebook.ipynb     # Main notebook (all steps)
 README.md                # This file
-```
+``
